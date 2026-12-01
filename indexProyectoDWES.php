@@ -21,8 +21,10 @@
             <div class="UD2" id="2">
                 <p>UT2: INSTALACIÓN, CONFIGURACIÓN Y DOCUMENTACIÓN DEL ENTORNO DE DESARROLLO Y DEL ENTORNO DE EXPLOTACIÓN</p>
                 <a href="https://github.com/AlvaroCalde/ACPDAWProyectoDAW/blob/master/docs/ServidorDeDesarrollo.md" class="ej"  target="_blank">USED</a>
+                <a href="https://github.com/AlvaroCalde/ACPDAWProyectoDAW/blob/master/docs/EntornoExplotacion.md" class="ej"  target="_blank">USEE</a>
                 <a href="https://github.com/AlvaroCalde/ACPDAWProyectoDAW/blob/master/docs/ClienteDeDesarrollo.md" class="ej"  target="_blank">W10ED</a>
                 <a href="https://github.com/AlvaroCalde/ACPDWESProyectoDWES/blob/master/doc/Clases_y_funciones.md" class="ej"  target="_blank">Clases y funciones</a>
+                <a href="https://github.com/AlvaroCalde/ACPDAWProyectoDAW/blob/master/docs/GitHub.md" class="ej"  target="_blank">Guía Git</a>
             </div>
             
             <div class="UD3" id="3"> 
